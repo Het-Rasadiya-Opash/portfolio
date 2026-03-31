@@ -1,0 +1,56 @@
+/* IncomeChart.css — PRECISION.IO Styled */
+
+.finance-card {
+  width: 100%;
+  position: relative;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.time-tabs {
+  display: flex;
+  gap: 4px;
+  background: rgba(17, 20, 23, 0.5);
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid rgba(70, 72, 75, 0.2);
+  width: fit-content;
+}
+
+.time-tabs .tab {
+  background: transparent;
+  border: none;
+  color: #aaabaf;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.time-tabs .tab:hover {
+  color: #f9f9fd;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.time-tabs .tab.active {
+  background: linear-gradient(135deg, #5bff49 0%, #07ca09 100%);
+  color: #003700;
+  box-shadow: 0 4px 12px rgba(91, 255, 73, 0.3);
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 320px;
+  position: relative;
+}
+
+/* Custom tooltip styling is handled via Chart.js options but these classes reflect the intent */
